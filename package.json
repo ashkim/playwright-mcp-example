@@ -14,7 +14,7 @@
   "license": "ISC",
   "description": "",
   "devDependencies": {
-    "@playwright/mcp": "^0.0.13",
+    "@playwright/mcp": "^0.0.40",
     "@playwright/test": "^1.51.1"
   }
 }
